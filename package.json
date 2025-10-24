@@ -1,6 +1,6 @@
 {
   "name": "react-component-usage-visualizer",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "React Component Usage Visualizer - Real-time component analytics, render tracking, performance monitoring, and debugging tools for React.js and React Native apps. Track component renders, prop changes, hook activity, and detect performance issues with an interactive dashboard overlay.",
   "main": "src/index.js",
   "files": [
