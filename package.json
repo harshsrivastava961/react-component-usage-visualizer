@@ -1,0 +1,49 @@
+{
+  "name": "react-component-usage-visualizer",
+  "version": "1.0.0",
+  "description": "A developer tool React component/hook that analyzes usage of your components in React.js and React Native apps dynamically (DEV only), displaying a live overlay with component render analytics, prop changes, hook activity, and unused component detection.",
+  "main": "src/index.js",
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "react",
+    "component",
+    "usage",
+    "visualizer",
+    "analytics",
+    "profiler",
+    "dev-tools",
+    "overlay",
+    "performance",
+    "debugging"
+  ],
+  "author": "Harsh Srivastava",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/harshsrivastava961/react-component-usage-visualizer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/harshsrivastava961/react-component-usage-visualizer/issues"
+  },
+  "homepage": "https://github.com/harshsrivastava961/react-component-usage-visualizer#readme",
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "peerDependenciesMeta": {
+    "react-dom": {
+      "optional": true
+    },
+    "react-native": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}
