@@ -1,7 +1,7 @@
 {
   "name": "react-component-usage-visualizer",
   "version": "1.0.0",
-  "description": "A developer tool React component/hook that analyzes usage of your components in React.js and React Native apps dynamically (DEV only), displaying a live overlay with component render analytics, prop changes, hook activity, and unused component detection.",
+  "description": "🔍 React Component Usage Visualizer - Real-time component analytics, render tracking, performance monitoring, and debugging tools for React.js and React Native apps. Track component renders, prop changes, hook activity, and detect performance issues with an interactive dashboard overlay.",
   "main": "src/index.js",
   "files": [
     "src"
@@ -11,15 +11,25 @@
   },
   "keywords": [
     "react",
-    "component",
-    "usage",
-    "visualizer",
-    "analytics",
-    "profiler",
+    "react-native",
+    "component-analytics",
+    "performance-monitoring",
+    "render-tracking",
     "dev-tools",
+    "debugging",
+    "profiler",
     "overlay",
-    "performance",
-    "debugging"
+    "dashboard",
+    "analytics",
+    "visualizer",
+    "component-usage",
+    "react-hooks",
+    "performance-optimization",
+    "development-tools",
+    "react-devtools",
+    "component-profiler",
+    "render-optimization",
+    "react-performance"
   ],
   "author": "Harsh Srivastava",
   "license": "MIT",
