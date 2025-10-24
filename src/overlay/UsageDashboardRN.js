@@ -289,7 +289,7 @@ export function UsageDashboardRN() {
   const renderIssues = () => React.createElement('View', { style: styles.section },
     React.createElement('Text', { style: styles.sectionTitle }, 'Performance Issues'),
     issues.length === 0 ? 
-      React.createElement('Text', { style: [styles.metricText, { color: '#44ff44' }] }, 'No issues detected! 🎉') :
+      React.createElement('Text', { style: [styles.metricText, { color: '#44ff44' }] }, 'No issues detected!') :
       issues.map((issue, index) => 
         React.createElement('View', {
           key: index,

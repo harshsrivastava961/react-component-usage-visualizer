@@ -1,4 +1,4 @@
-# 🔍 React Component Usage Visualizer
+# React Component Usage Visualizer
 
 [![npm version](https://img.shields.io/npm/v/react-component-usage-visualizer.svg)](https://www.npmjs.com/package/react-component-usage-visualizer)
 [![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
@@ -7,27 +7,27 @@
 
 **Real-time React component analytics, render tracking, and performance monitoring** - A powerful developer tool that provides live component usage visualization, render analytics, prop change tracking, and performance insights for both React.js and React Native applications.
 
-## 🚀 Key Features
+## Key Features
 
-### 📊 **Real-time Component Analytics**
-- 🔎 **Live overlay dashboard** - Interactive analytics panel with real-time updates
-- 📈 **Render count tracking** - Monitor how many times each component renders
-- ⚡ **Performance metrics** - Total renders, averages, and efficiency insights
-- 🎯 **Component usage heatmap** - Visual representation of component activity
+### **Real-time Component Analytics**
+- **Live overlay dashboard** - Interactive analytics panel with real-time updates
+- **Render count tracking** - Monitor how many times each component renders
+- **Performance metrics** - Total renders, averages, and efficiency insights
+- **Component usage heatmap** - Visual representation of component activity
 
-### 🔍 **Advanced Debugging Tools**
-- 💡 **Render reason inspector** - Know why components re-render (props, state, context)
-- 🔗 **Dependency chain visualization** - See parent-child render relationships
-- 🧩 **Hook activity tracker** - Monitor useEffect, useMemo, useState triggers
-- ⚠️ **Unused component detector** - Find components that never render
+### **Advanced Debugging Tools**
+- **Render reason inspector** - Know why components re-render (props, state, context)
+- **Dependency chain visualization** - See parent-child render relationships
+- **Hook activity tracker** - Monitor useEffect, useMemo, useState triggers
+- **Unused component detector** - Find components that never render
 
-### 📱 **Cross-Platform Support**
-- 🌐 **React.js support** - Full compatibility with web applications
-- 📱 **React Native support** - Native mobile app analytics
-- 🔄 **Auto platform detection** - Automatically adapts to your environment
-- 📤 **Data export** - Export analytics as JSON/CSV for further analysis
+### **Cross-Platform Support**
+- **React.js support** - Full compatibility with web applications
+- **React Native support** - Native mobile app analytics
+- **Auto platform detection** - Automatically adapts to your environment
+- **Data export** - Export analytics as JSON/CSV for further analysis
 
-## ⚡ Quick Start
+## Quick Start
 
 ```bash
 npm install react-component-usage-visualizer
@@ -51,16 +51,16 @@ function App() {
 }
 ```
 
-## 🎯 Why Choose This Package?
+## Why Choose This Package?
 
 **Unlike React DevTools or Storybook**, this package provides:
-- ✅ **Real-time overlay** - See analytics while your app runs
-- ✅ **Zero configuration** - Just add one hook and one component
-- ✅ **Cross-platform** - Works with React.js and React Native
-- ✅ **Performance focused** - Built specifically for render optimization
-- ✅ **Developer friendly** - Easy integration, comprehensive analytics
+- **Real-time overlay** - See analytics while your app runs
+- **Zero configuration** - Just add one hook and one component
+- **Cross-platform** - Works with React.js and React Native
+- **Performance focused** - Built specifically for render optimization
+- **Developer friendly** - Easy integration, comprehensive analytics
 
-## 📦 Installation
+## Installation
 
 ```bash
 # Install the package
@@ -73,7 +73,7 @@ yarn add react-component-usage-visualizer
 pnpm add react-component-usage-visualizer
 ```
 
-## 🎨 Dashboard Preview
+## Dashboard Preview
 
 The package provides a beautiful, interactive dashboard that shows:
 - **Component render counts** in real-time
@@ -81,7 +81,7 @@ The package provides a beautiful, interactive dashboard that shows:
 - **Visual heatmap** of component activity
 - **Export functionality** for data analysis
 
-## 🔧 Use Cases
+## Use Cases
 
 Perfect for:
 - **Performance optimization** - Find components that render too often
@@ -90,7 +90,7 @@ Perfect for:
 - **Development** - Monitor component behavior during development
 - **Testing** - Verify component rendering in different scenarios
 
-## 🚀 Quick Start
+## Quick Start
 
 ```jsx
 import React from 'react';
@@ -108,7 +108,7 @@ function MyApp() {
 }
 ```
 
-## 📖 Usage Examples
+## Usage Examples
 
 ### Basic Component Tracking
 
@@ -183,7 +183,7 @@ function App() {
 }
 ```
 
-## 🛠️ API Reference
+## API Reference
 
 ### Hooks
 
@@ -246,7 +246,7 @@ Returns true if running in web browser environment.
 #### `getExportMethod()`
 Returns the export method for the current platform: 'download' (web) or 'console' (React Native).
 
-## 🎨 Dashboard Features
+## Dashboard Features
 
 ### Overview Tab
 - Total components tracked
@@ -266,7 +266,7 @@ Returns the export method for the current platform: 'download' (web) or 'console
 - Unused component detection
 - Performance optimization suggestions
 
-## 🔧 Advanced Configuration
+## Advanced Configuration
 
 ### Custom Analytics
 
@@ -293,7 +293,7 @@ const issues = detectPerformanceIssues(usageData);
 console.log('Performance issues:', issues);
 ```
 
-## 🚨 Development Mode Only
+## Development Mode Only
 
 This package is designed for development use only. The dashboard and tracking features should not be included in production builds. Consider using environment checks:
 
@@ -310,20 +310,20 @@ function App() {
 }
 ```
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
-## 📄 License
+## License
 
 MIT License - see [LICENSE](LICENSE) file for details.
 
-## 🔗 Links
+## Links
 
 - [GitHub Repository](https://github.com/harshsrivastava961/react-component-usage-visualizer)
 - [NPM Package](https://www.npmjs.com/package/react-component-usage-visualizer)
 - [Issues](https://github.com/harshsrivastava961/react-component-usage-visualizer/issues)
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 Inspired by React DevTools and the need for better component performance visualization in development environments.

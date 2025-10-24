@@ -273,7 +273,7 @@ export function UsageDashboard() {
       React.createElement('div', { style: sectionStyle },
         React.createElement('h4', { style: { margin: '0 0 8px 0', fontSize: '12px' } }, 'Performance Issues'),
         issues.length === 0 ? 
-          React.createElement('div', { style: { color: '#44ff44' } }, 'No issues detected! 🎉') :
+          React.createElement('div', { style: { color: '#44ff44' } }, 'No issues detected!') :
           issues.map((issue, index) => 
             React.createElement('div', {
               key: index,
